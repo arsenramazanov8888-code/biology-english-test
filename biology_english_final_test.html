@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biology & English — Final Test</title>
+<style>
+:root{--ink:#172033;--muted:#64748b;--line:#e2e8f0;--paper:#fff;--bg:#f4f7fb;--accent:#2867d8;--soft:#eaf1ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(135deg,#183b70,#2867d8);color:#fff;padding:30px 18px}
+.hero{max-width:900px;margin:auto}.hero h1{margin:0 0 5px;font-size:clamp(27px,5vw,38px)}.hero p{margin:0;color:#dce8ff}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.pill{background:#ffffff20;border:1px solid #ffffff45;padding:5px 11px;border-radius:30px;font-size:13px}
+main{max-width:900px;margin:22px auto;padding:0 14px 50px}.panel,.section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 14px #1e293b08}
+.student{display:grid;grid-template-columns:1fr 1fr;gap:12px}.student label,.q label{display:block;font-weight:650;margin-bottom:6px}
+input[type=text],select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:9px;padding:10px 11px;font:inherit;background:white;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid #2867d825;border-color:var(--accent)}
+.section h2{margin:0 0 2px;font-size:22px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+.q{padding:14px 0;border-top:1px solid var(--line)}.q:first-of-type{border-top:0}.q p{margin:0 0 9px;font-weight:600}
+.options{display:grid;gap:7px}.options label{font-weight:400;display:flex;align-items:flex-start;gap:9px;cursor:pointer}.options input{margin-top:5px;accent-color:var(--accent)}
+.timerbar{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;box-shadow:0 4px 16px #0f172a10}
+#timer{font-weight:800;font-variant-numeric:tabular-nums;font-size:20px}.timer-actions{display:flex;gap:8px}
+button{border:0;border-radius:9px;padding:10px 15px;font:inherit;font-weight:650;cursor:pointer}.primary{background:var(--accent);color:#fff}.secondary{background:var(--soft);color:#17458e}.danger{background:#fee2e2;color:#991b1b}
+button:disabled{opacity:.5;cursor:not-allowed}.hint{color:var(--muted);font-size:13px}
+#result{display:none}.resultbox{background:#eff6ff;border:1px solid #bfdbfe;padding:15px;border-radius:12px}
+.teacher{margin-top:14px}.teacher summary{cursor:pointer;font-weight:650;color:#17458e}.script{white-space:pre-line;background:#f8fafc;padding:14px;border-radius:10px;margin-top:10px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:8px}
+@media(max-width:600px){.student{grid-template-columns:1fr}.panel,.section{padding:15px}.timerbar{align-items:flex-start;gap:8px;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><div class="hero">
+<h1>Biology & English</h1><p>Final English Test · A1–A2</p>
+<div class="meta"><span class="pill">Medium–Hard</span><span class="pill">30 minutes</span><span class="pill">50 questions</span><span class="pill">50 points</span></div>
+</div></header>
+<main>
+<div class="timerbar"><div><div class="hint">TIME REMAINING</div><div id="timer">30:00</div></div><div class="timer-actions"><button class="secondary" id="pauseBtn" type="button">Pause</button><button class="danger" id="resetBtn" type="button">Reset</button></div></div>
+<div class="panel">
+<div class="student">
+<div><label for="student">Student's name</label><input id="student" type="text" placeholder="Enter your name"></div>
+<div><label for="date">Date</label><input id="date" type="text" placeholder="DD/MM/YYYY"></div>
+</div>
+<p class="hint">Read each question carefully. Choose an answer or type in the answer box. Your teacher will read the listening passage twice.</p>
+</div>
+
+<section class="section"><h2>Part 1. Grammar</h2><p class="sub">12 minutes · 20 points</p>
+<h3>Exercise 1. Choose the correct answer.</h3>
+<div class="q"><p>1. A dolphin ___ a mammal.</p><div class="options">
+<label><input type="radio" name="q1" value="a"> is</label><label><input type="radio" name="q1" value="b"> are</label><label><input type="radio" name="q1" value="c"> am</label></div></div>
+<div class="q"><p>2. Birds ___ fly, but penguins cannot.</p><div class="options">
+<label><input type="radio" name="q2" value="a"> can</label><label><input type="radio" name="q2" value="b"> must</label><label><input type="radio" name="q2" value="c"> does</label></div></div>
+<div class="q"><p>3. Look! The frog ___ into the water.</p><div class="options">
+<label><input type="radio" name="q3" value="a"> jumps</label><label><input type="radio" name="q3" value="b"> is jumping</label><label><input type="radio" name="q3" value="c"> jumped</label></div></div>
+<div class="q"><p>4. Last year, scientists ___ a new species.</p><div class="options">
+<label><input type="radio" name="q4" value="a"> find</label><label><input type="radio" name="q4" value="b"> found</label><label><input type="radio" name="q4" value="c"> finds</label></div></div>
+<div class="q"><p>5. The dinosaurs ___ alive millions of years ago.</p><div class="options">
+<label><input type="radio" name="q5" value="a"> was</label><label><input type="radio" name="q5" value="b"> were</label><label><input type="radio" name="q5" value="c"> are</label></div></div>
+<div class="q"><p>6. The animal didn't ___ any food yesterday.</p><div class="options">
+<label><input type="radio" name="q6" value="a"> ate</label><label><input type="radio" name="q6" value="b"> eats</label><label><input type="radio" name="q6" value="c"> eat</label></div></div>
+<div class="q"><p>7. In the future, scientists ___ discover new medicines.</p><div class="options">
+<label><input type="radio" name="q7" value="a"> will</label><label><input type="radio" name="q7" value="b"> are</label><label><input type="radio" name="q7" value="c"> did</label></div></div>
+<div class="q"><p>8. An elephant is ___ than a mouse.</p><div class="options">
+<label><input type="radio" name="q8" value="a"> big</label><label><input type="radio" name="q8" value="b"> bigger</label><label><input type="radio" name="q8" value="c"> biggest</label></div></div>
+<h3>Exercise 2. Find and correct the mistake.</h3>
+<div class="q"><p>9. She are interested in biology.</p><input type="text" id="q9" placeholder="Write the corrected sentence"></div>
+<div class="q"><p>10. A tiger don't eat plants.</p><input type="text" id="q10" placeholder="Write the corrected sentence"></div>
+<div class="q"><p>11. The animals was hungry yesterday.</p><input type="text" id="q11" placeholder="Write the corrected sentence"></div>
+<div class="q"><p>12. The scientists is studying insects now.</p><input type="text" id="q12" placeholder="Write the corrected sentence"></div>
+<div class="q"><p>13. Did you saw the bird?</p><input type="text" id="q13" placeholder="Write the corrected sentence"></div>
+<div class="q"><p>14. A fish can swims.</p><input type="text" id="q14" placeholder="Write the corrected sentence"></div>
+<h3>Exercise 3. Complete with the correct form of the verb.</h3>
+<div class="q"><p>15. Bees usually ___ (make) honey.</p><input type="text" id="q15" placeholder="Your answer"></div>
+<div class="q"><p>16. The scientist ___ (observe) the insects right now.</p><input type="text" id="q16" placeholder="Your answer"></div>
+<div class="q"><p>17. We ___ (see) a fox at the wildlife centre yesterday.</p><input type="text" id="q17" placeholder="Your answer"></div>
+<div class="q"><p>18. A whale ___ (be) a mammal.</p><input type="text" id="q18" placeholder="Your answer"></div>
+<div class="q"><p>19. They are ___ (visit) the science museum next week.</p><input type="text" id="q19" placeholder="Your answer"></div>
+<div class="q"><p>20. You ___ throw rubbish into rivers. (shouldn't)</p><input type="text" id="q20" placeholder="Write the complete phrase"></div>
+</section>
+
+<section class="section"><h2>Part 2. Vocabulary & Verb Forms</h2><p class="sub">5 minutes · 10 points</p>
+<h3>Exercise 4. Match each word to its definition.</h3>
+<p class="hint">Choose the correct word from the list for each definition.</p>
+<div class="q"><p>21. A place where an animal or plant lives.</p><select id="q21"><option value="">Choose a word</option><option>Habitat</option><option>Predator</option><option>Fossil</option><option>Breathe</option><option>Herbivore</option></select></div>
+<div class="q"><p>22. An animal that hunts other animals.</p><select id="q22"><option value="">Choose a word</option><option>Habitat</option><option>Predator</option><option>Fossil</option><option>Breathe</option><option>Herbivore</option></select></div>
+<div class="q"><p>23. The remains or trace of an ancient living thing.</p><select id="q23"><option value="">Choose a word</option><option>Habitat</option><option>Predator</option><option>Fossil</option><option>Breathe</option><option>Herbivore</option></select></div>
+<div class="q"><p>24. To take air into and out of the body.</p><select id="q24"><option value="">Choose a word</option><option>Habitat</option><option>Predator</option><option>Fossil</option><option>Breathe</option><option>Herbivore</option></select></div>
+<div class="q"><p>25. An animal that eats plants.</p><select id="q25"><option value="">Choose a word</option><option>Habitat</option><option>Predator</option><option>Fossil</option><option>Breathe</option><option>Herbivore</option></select></div>
+<h3>Exercise 5. Write the Past Simple form.</h3>
+<div class="q"><p>26. go →</p><input type="text" id="q26"></div><div class="q"><p>27. see →</p><input type="text" id="q27"></div><div class="q"><p>28. eat →</p><input type="text" id="q28"></div><div class="q"><p>29. find →</p><input type="text" id="q29"></div><div class="q"><p>30. swim →</p><input type="text" id="q30"></div>
+</section>
+
+<section class="section"><h2>Part 3. Reading</h2><p class="sub">7 minutes · 10 points</p>
+<div class="panel" style="background:#f8fafc;box-shadow:none"><h3>The Secret Life of Bees</h3>
+<p>Bees are small insects, but they play a very important role in nature. They help many plants reproduce by carrying pollen from one flower to another. This process is called pollination.</p>
+<p>Bees live in groups called colonies. Each colony has a queen, worker bees and drones. Worker bees collect nectar and pollen from flowers. They also take care of the young bees and protect the hive.</p>
+<p>Bees can communicate with each other through movement. One interesting example is the waggle dance. A bee performs this dance to show other bees where to find food.</p>
+<p>Unfortunately, the number of bees in some parts of the world is decreasing. Pollution, climate change and the loss of natural habitats are some of the reasons. People can help bees by planting flowers and protecting their environments.</p></div>
+<h3>Exercise 6. Write True or False.</h3>
+<div class="q"><p>31. Bees help plants reproduce.</p><div class="options"><label><input type="radio" name="q31" value="true"> True</label><label><input type="radio" name="q31" value="false"> False</label></div></div>
+<div class="q"><p>32. Bees live alone.</p><div class="options"><label><input type="radio" name="q32" value="true"> True</label><label><input type="radio" name="q32" value="false"> False</label></div></div>
+<div class="q"><p>33. Worker bees collect nectar and pollen.</p><div class="options"><label><input type="radio" name="q33" value="true"> True</label><label><input type="radio" name="q33" value="false"> False</label></div></div>
+<div class="q"><p>34. Bees use the waggle dance to communicate information about food.</p><div class="options"><label><input type="radio" name="q34" value="true"> True</label><label><input type="radio" name="q34" value="false"> False</label></div></div>
+<div class="q"><p>35. Planting flowers can help bees.</p><div class="options"><label><input type="radio" name="q35" value="true"> True</label><label><input type="radio" name="q35" value="false"> False</label></div></div>
+<h3>Exercise 7. Answer the questions.</h3>
+<div class="q"><p>36. What is pollination?</p><textarea id="q36" rows="2"></textarea></div>
+<div class="q"><p>37. What are the three types of bees in a colony?</p><textarea id="q37" rows="2"></textarea></div>
+<div class="q"><p>38. What do worker bees collect?</p><textarea id="q38" rows="2"></textarea></div>
+<div class="q"><p>39. How do bees show other bees where to find food?</p><textarea id="q39" rows="2"></textarea></div>
+<div class="q"><p>40. Name one reason why the number of bees is decreasing.</p><textarea id="q40" rows="2"></textarea></div>
+</section>
+
+<section class="section"><h2>Part 4. Listening</h2><p class="sub">6 minutes · 10 points</p>
+<div class="panel" style="background:#f8fafc;box-shadow:none"><strong>Instructions</strong><p>Listen carefully. Your teacher will read a text twice. The text is not shown in the student section.</p></div>
+<h3>Exercise 8. Choose the correct answer.</h3>
+<div class="q"><p>41. Where did Emma go?</p><div class="options"><label><input type="radio" name="q41" value="a"> To a wildlife centre</label><label><input type="radio" name="q41" value="b"> To a zoo</label><label><input type="radio" name="q41" value="c"> To a museum</label></div></div>
+<div class="q"><p>42. Which animals did she see first?</p><div class="options"><label><input type="radio" name="q42" value="a"> Foxes</label><label><input type="radio" name="q42" value="b"> Owls</label><label><input type="radio" name="q42" value="c"> Deer</label></div></div>
+<div class="q"><p>43. What did she learn about owls?</p><div class="options"><label><input type="radio" name="q43" value="a"> They can turn their heads</label><label><input type="radio" name="q43" value="b"> They cannot fly</label><label><input type="radio" name="q43" value="c"> They live underwater</label></div></div>
+<div class="q"><p>44. Which animals were eating grass?</p><div class="options"><label><input type="radio" name="q44" value="a"> Foxes</label><label><input type="radio" name="q44" value="b"> Deer</label><label><input type="radio" name="q44" value="c"> Owls</label></div></div>
+<div class="q"><p>45. When does Emma want to visit again?</p><div class="options"><label><input type="radio" name="q45" value="a"> Next week</label><label><input type="radio" name="q45" value="b"> Next year</label><label><input type="radio" name="q45" value="c"> Tomorrow</label></div></div>
+<h3>Exercise 9. Complete the sentences.</h3>
+<div class="q"><p>46. Emma visited the wildlife centre with her ___.</p><input type="text" id="q46"></div>
+<div class="q"><p>47. The foxes were ___.</p><input type="text" id="q47"></div>
+<div class="q"><p>48. The owls were sitting in the ___.</p><input type="text" id="q48"></div>
+<div class="q"><p>49. The deer were eating ___.</p><input type="text" id="q49"></div>
+<div class="q"><p>50. Emma wants to learn more about ___.</p><input type="text" id="q50"></div>
+<details class="teacher"><summary>Teacher only: listening script (open before reading aloud)</summary>
+<div class="script">Emma visited a wildlife centre with her class last Saturday. They saw foxes first. The foxes were sleeping in a quiet area. Then they visited the owls. A guide explained that owls can turn their heads to look around. After that, Emma saw deer eating grass in a large field. She enjoyed the visit and wants to come back next week. She would like to learn more about how animals live in the wild.</div>
+<p class="hint">Read the script twice at a natural, steady speed. Keep this section closed while the student is answering.</p>
+</details>
+</section>
+
+<div class="panel">
+<button class="primary" id="submitBtn" type="button">Submit test</button>
+<p class="hint">Submitting ends the timer. The website will show the unanswered questions count and let you print or save the completed answers as a PDF.</p>
+<div id="result"><div class="resultbox" id="resultText"></div><p><button class="secondary" type="button" onclick="window.print()">Print / Save as PDF</button></p></div>
+</div>
+<footer>Biology & English · Final assessment · Student copy</footer>
+</main>
+<script>
+let seconds=1800, running=true, finished=false, interval;
+const timer=document.getElementById('timer'),pauseBtn=document.getElementById('pauseBtn');
+function showTime(){let m=Math.floor(seconds/60),s=seconds%60;timer.textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');}
+function tick(){if(!running||finished)return;seconds--;showTime();if(seconds<=0){running=false;finishTest(true);}}
+function start(){interval=setInterval(tick,1000)}showTime();start();
+pauseBtn.addEventListener('click',()=>{if(finished)return;running=!running;pauseBtn.textContent=running?'Pause':'Resume';});
+document.getElementById('resetBtn').addEventListener('click',()=>{if(!confirm('Reset the timer to 30:00? Your answers will remain.'))return;seconds=1800;running=true;finished=false;pauseBtn.textContent='Pause';showTime();});
+function val(id){let el=document.getElementById(id);return el?el.value.trim():''}
+function radio(name){let el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:''}
+function finishTest(auto=false){
+ if(finished)return;finished=true;running=false;pauseBtn.disabled=true;
+ let unanswered=0;
+ for(let i=1;i<=50;i++){
+   let a=(i===1||i===2||i===3||i===4||i===5||i===6||i===7||i===8||[31,32,33,34,35,41,42,43,44,45].includes(i))?radio('q'+i):val('q'+i);
+   if(!a)unanswered++;
+ }
+ const box=document.getElementById('result');box.style.display='block';
+ document.getElementById('resultText').innerHTML='<strong>'+(auto?'Time is up.':'Test submitted.')+'</strong><br>Unanswered questions: <strong>'+unanswered</strong> / 50.<br>Your responses are ready for your teacher to review. This version does not reveal the answer key or automatically grade open-ended answers.';
+ document.getElementById('submitBtn').disabled=true;
+ box.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.getElementById('submitBtn').addEventListener('click',()=>{if(confirm('Submit your test now? You will not be able to edit your answers afterwards.'))finishTest(false);});
+</script>
+</body></html>
