@@ -145,6 +145,7 @@ function start(){
  interval=setInterval(tick,1000);
  showTime();
 }
+start();
 pauseBtn.addEventListener('click',()=>{if(finished)return;running=!running;pauseBtn.textContent=running?'Pause':'Resume';});
 document.getElementById('resetBtn').addEventListener('click',()=>{if(!confirm('Reset the timer to 30:00? Your answers will remain.'))return;seconds=1800;running=true;finished=false;pauseBtn.textContent='Pause';showTime();});
 function val(id){let el=document.getElementById(id);return el?el.value.trim():''}
@@ -157,7 +158,7 @@ function finishTest(auto=false){
    if(!a)unanswered++;
  }
  const box=document.getElementById('result');box.style.display='block';
- document.getElementById('resultText').innerHTML='<strong>'+(auto?'Time is up.':'Test submitted.')+'</strong><br>Unanswered questions: <strong>'+unanswered</strong> / 50.<br>Your responses are ready for your teacher to review. This version does not reveal the answer key or automatically grade open-ended answers.';
+ document.getElementById('resultText').innerHTML='<strong>'+(auto?'Time is up.':'Test submitted.')+'</strong><br>Unanswered questions: <strong>'+unanswered+'</strong> / 50.<br>Your responses are ready for your teacher to review. This version does not reveal the answer key or automatically grade open-ended answers.';
  document.getElementById('submitBtn').disabled=true;
  box.scrollIntoView({behavior:'smooth',block:'center'});
 }
