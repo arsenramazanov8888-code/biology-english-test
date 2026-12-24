@@ -140,7 +140,11 @@ let seconds=1800, running=true, finished=false, interval;
 const timer=document.getElementById('timer'),pauseBtn=document.getElementById('pauseBtn');
 function showTime(){let m=Math.floor(seconds/60),s=seconds%60;timer.textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');}
 function tick(){if(!running||finished)return;seconds--;showTime();if(seconds<=0){running=false;finishTest(true);}}
-function start(){interval=setInterval(tick,1000)}showTime();start();
+function start(){
+ if(interval) return;
+ interval=setInterval(tick,1000);
+ showTime();
+}
 pauseBtn.addEventListener('click',()=>{if(finished)return;running=!running;pauseBtn.textContent=running?'Pause':'Resume';});
 document.getElementById('resetBtn').addEventListener('click',()=>{if(!confirm('Reset the timer to 30:00? Your answers will remain.'))return;seconds=1800;running=true;finished=false;pauseBtn.textContent='Pause';showTime();});
 function val(id){let el=document.getElementById(id);return el?el.value.trim():''}
